@@ -1,0 +1,1 @@
+Esther (STB ep 47, 2026-12-13 10 AM PT). Engine = Daniel.tsx (Solomon engine). Restore Daniel.tsx file list (core, shade, cardshade, ink, lensblur, grade, paint2, locations9, locations14) + these files. toon2.ts here = toon2-jacob + sceptre/scroll/ring/cup items + long hair for lashes costumes.
